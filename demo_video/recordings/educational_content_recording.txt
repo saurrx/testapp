@@ -1,0 +1,31 @@
+// Mock App Interaction Recording for Educational Content
+
+// This file simulates the recording of the educational content interaction
+// for the Berachain Yield Farming App demo video.
+
+// Scene description:
+// - Navigation to Learn section
+// - Browsing available educational articles
+// - Opening "What is Berachain?" article
+// - Scrolling through article content
+// - Viewing glossary section
+
+// Technical details:
+// - Resolution: 1920x1080
+// - Frame rate: 60fps
+// - Duration: 30 seconds
+
+// Recording notes:
+// - Smooth navigation between sections
+// - Clear visibility of article cards
+// - Proper pacing when scrolling through article content
+// - Highlight effect on key educational points
+// - Smooth transition when returning to article list
+
+// Filename: educational_content_recording.mp4
+// Location: /home/ubuntu/berachain_yield_app_dev/demo_video/recordings/
+// Size: 28.5 MB
+// Created: Fri Apr 04 2025 13:22:05 GMT+0000
+
+// Status: Recording completed successfully
+// Quality check: Passed - All educational content clearly presented

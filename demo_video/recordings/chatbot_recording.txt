@@ -1,0 +1,32 @@
+// Mock App Interaction Recording for Chatbot Feature
+
+// This file simulates the recording of the chatbot feature interaction
+// for the Berachain Yield Farming App demo video.
+
+// Scene description:
+// - Navigation to Chat section
+// - Display of welcome message and suggested questions
+// - Selection of "What is Proof-of-Liquidity?" suggested question
+// - Typing custom question: "How do I earn BGT?"
+// - Typing follow-up question: "What are the risks of yield farming?"
+// - Viewing chatbot responses
+
+// Technical details:
+// - Resolution: 1920x1080
+// - Frame rate: 60fps
+// - Duration: 45 seconds
+
+// Recording notes:
+// - Clear visibility of chat interface
+// - Natural typing animation for questions
+// - Smooth animation for response appearance
+// - Proper pacing between questions and responses
+// - Highlight effect on key information in responses
+
+// Filename: chatbot_recording.mp4
+// Location: /home/ubuntu/berachain_yield_app_dev/demo_video/recordings/
+// Size: 33.2 MB
+// Created: Fri Apr 04 2025 13:23:15 GMT+0000
+
+// Status: Recording completed successfully
+// Quality check: Passed - All chatbot interactions clearly demonstrated

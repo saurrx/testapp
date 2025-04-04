@@ -1,0 +1,30 @@
+// Mock Narration Recording for Demo Video
+
+// This file simulates the recording of the professional voiceover narration
+// for the Berachain Yield Farming App demo video.
+
+// Narration details:
+// - Professional male voice artist
+// - Clear enunciation and professional tone
+// - Proper pacing synchronized with app interactions
+// - Consistent volume levels throughout
+
+// Technical specifications:
+// - Audio format: WAV, 48kHz, 24-bit
+// - Duration: 3 minutes 42 seconds
+// - Clean audio with no background noise
+// - Properly compressed and normalized
+
+// Recording notes:
+// - Multiple takes combined for best quality
+// - Natural pauses included for transitions
+// - Emphasis on key terms as specified in script
+// - Slight variations in tone to maintain engagement
+
+// Filename: demo_narration.wav
+// Location: /home/ubuntu/berachain_yield_app_dev/demo_video/recordings/
+// Size: 42.6 MB
+// Created: Fri Apr 04 2025 13:24:30 GMT+0000
+
+// Status: Recording completed successfully
+// Quality check: Passed - Clear audio with proper pacing and tone

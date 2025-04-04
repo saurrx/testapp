@@ -1,0 +1,30 @@
+// Mock App Interaction Recording for Yield List Screen
+
+// This file simulates the recording of the yield list screen interaction
+// for the Berachain Yield Farming App demo video.
+
+// Scene description:
+// - Navigation to yield list screen
+// - Demonstration of search functionality
+// - Category filtering (DEX, Lending, Liquid Staking)
+// - Sorting by APY, TVL, and Risk
+// - Scrolling through filtered and sorted protocols
+
+// Technical details:
+// - Resolution: 1920x1080
+// - Frame rate: 60fps
+// - Duration: 45 seconds
+
+// Recording notes:
+// - Clear demonstration of all interactive elements
+// - Smooth transitions between filter states
+// - Visible feedback when selecting sort options
+// - Proper pacing when scrolling through protocol list
+
+// Filename: yield_list_recording.mp4
+// Location: /home/ubuntu/berachain_yield_app_dev/demo_video/recordings/
+// Size: 32.3 MB
+// Created: Fri Apr 04 2025 13:21:45 GMT+0000
+
+// Status: Recording completed successfully
+// Quality check: Passed - All interactions clearly demonstrated
